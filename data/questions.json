@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "question": "What is machine learning and how does it differ from traditional programming?",
+    "reference": "Machine learning is a subset of artificial intelligence where algorithms learn patterns from data rather than being explicitly programmed with rules. Unlike traditional programming where developers write specific instructions, ML systems improve their performance through experience.",
+    "gold_chunks": [],
+    "category": "fundamentals"
+  },
+  {
+    "id": 2,
+    "question": "Explain the attention mechanism in transformer models.",
+    "reference": "The attention mechanism allows models to focus on relevant parts of the input when processing each element. It computes attention weights that determine how much each input token should contribute to the output, enabling the model to capture long-range dependencies.",
+    "gold_chunks": [],
+    "category": "deep_learning"
+  },
+  {
+    "id": 3,
+    "question": "What are the key differences between supervised and unsupervised learning?",
+    "reference": "Supervised learning uses labeled data where the correct output is known, training models to map inputs to outputs. Unsupervised learning works with unlabeled data, finding patterns and structures without predefined categories or targets.",
+    "gold_chunks": [],
+    "category": "fundamentals"
+  },
+  {
+    "id": 4,
+    "question": "How do convolutional neural networks process images?",
+    "reference": "CNNs use convolutional layers with filters that slide over the image to detect local patterns like edges and textures. Pooling layers reduce spatial dimensions, and deeper layers combine these features to recognize complex objects and patterns.",
+    "gold_chunks": [],
+    "category": "computer_vision"
+  },
+  {
+    "id": 5,
+    "question": "What is transfer learning and why is it useful?",
+    "reference": "Transfer learning involves using a pre-trained model on a new but related task. It's useful because it leverages knowledge learned from large datasets, reducing training time and data requirements while often achieving better performance on smaller datasets.",
+    "gold_chunks": [],
+    "category": "deep_learning"
+  },
+  {
+    "id": 6,
+    "question": "Describe the backpropagation algorithm in neural networks.",
+    "reference": "Backpropagation is an algorithm for training neural networks that computes gradients of the loss function with respect to weights. It uses the chain rule to propagate errors backward through the network, enabling gradient descent optimization.",
+    "gold_chunks": [],
+    "category": "deep_learning"
+  },
+  {
+    "id": 7,
+    "question": "What is the purpose of dropout in deep learning?",
+    "reference": "Dropout is a regularization technique that randomly deactivates neurons during training to prevent overfitting. It forces the network to learn robust features that work with different neuron combinations, improving generalization.",
+    "gold_chunks": [],
+    "category": "deep_learning"
+  },
+  {
+    "id": 8,
+    "question": "How does reinforcement learning work?",
+    "reference": "Reinforcement learning trains agents to make sequential decisions by learning from interactions with an environment. The agent receives rewards or penalties for actions, learning to maximize cumulative reward through trial and error.",
+    "gold_chunks": [],
+    "category": "reinforcement_learning"
+  },
+  {
+    "id": 9,
+    "question": "What are the main challenges in natural language processing?",
+    "reference": "Key NLP challenges include ambiguity in language, context understanding, handling multiple languages, dealing with sarcasm and idioms, managing long-range dependencies, and capturing semantic meaning beyond surface patterns.",
+    "gold_chunks": [],
+    "category": "nlp"
+  },
+  {
+    "id": 10,
+    "question": "Explain the concept of word embeddings.",
+    "reference": "Word embeddings are dense vector representations of words that capture semantic relationships. Similar words have similar vectors, enabling models to understand meaning and relationships. Common methods include Word2Vec, GloVe, and contextual embeddings from transformers.",
+    "gold_chunks": [],
+    "category": "nlp"
+  },
+  {
+    "id": 11,
+    "question": "What is gradient descent and how does it work?",
+    "reference": "Gradient descent is an optimization algorithm that iteratively adjusts model parameters to minimize a loss function. It computes the gradient (slope) of the loss with respect to parameters and updates them in the opposite direction to find the minimum.",
+    "gold_chunks": [],
+    "category": "fundamentals"
+  },
+  {
+    "id": 12,
+    "question": "How do you prevent overfitting in machine learning models?",
+    "reference": "Overfitting can be prevented through regularization (L1/L2), dropout, early stopping, data augmentation, cross-validation, using simpler models, gathering more training data, and ensemble methods that combine multiple models.",
+    "gold_chunks": [],
+    "category": "fundamentals"
+  },
+  {
+    "id": 13,
+    "question": "What is the role of activation functions in neural networks?",
+    "reference": "Activation functions introduce non-linearity into neural networks, enabling them to learn complex patterns. Common functions include ReLU, sigmoid, and tanh. They determine whether neurons activate and help networks approximate non-linear functions.",
+    "gold_chunks": [],
+    "category": "deep_learning"
+  },
+  {
+    "id": 14,
+    "question": "Describe how batch normalization improves training.",
+    "reference": "Batch normalization normalizes layer inputs across a batch, reducing internal covariate shift. This stabilizes training, allows higher learning rates, reduces sensitivity to initialization, and acts as regularization, leading to faster convergence.",
+    "gold_chunks": [],
+    "category": "deep_learning"
+  },
+  {
+    "id": 15,
+    "question": "What are GANs and how do they generate data?",
+    "reference": "Generative Adversarial Networks consist of a generator that creates fake data and a discriminator that distinguishes real from fake. They train together in an adversarial process, with the generator learning to create increasingly realistic samples.",
+    "gold_chunks": [],
+    "category": "deep_learning"
+  },
+  {
+    "id": 16,
+    "question": "How do you evaluate the performance of a classification model?",
+    "reference": "Classification models are evaluated using metrics like accuracy, precision, recall, F1-score, ROC-AUC, and confusion matrices. The choice depends on the problem context, class balance, and whether false positives or negatives are more costly.",
+    "gold_chunks": [],
+    "category": "fundamentals"
+  },
+  {
+    "id": 17,
+    "question": "What is the difference between LSTM and GRU networks?",
+    "reference": "LSTMs use three gates (input, forget, output) and a separate cell state, while GRUs combine forget and input gates into an update gate. GRUs are simpler and faster but LSTMs can capture more complex patterns. Performance varies by task.",
+    "gold_chunks": [],
+    "category": "deep_learning"
+  },
+  {
+    "id": 18,
+    "question": "Explain the concept of feature engineering.",
+    "reference": "Feature engineering is the process of creating new input features from raw data to improve model performance. It includes transformation, scaling, encoding categorical variables, creating interaction terms, and domain-specific feature extraction.",
+    "gold_chunks": [],
+    "category": "fundamentals"
+  },
+  {
+    "id": 19,
+    "question": "What is cross-validation and why is it important?",
+    "reference": "Cross-validation is a technique for assessing model generalization by splitting data into multiple folds, training on some and testing on others. It provides more reliable performance estimates than a single train-test split and helps detect overfitting.",
+    "gold_chunks": [],
+    "category": "fundamentals"
+  },
+  {
+    "id": 20,
+    "question": "How do pre-trained language models like BERT work?",
+    "reference": "BERT uses bidirectional transformers pre-trained on masked language modeling and next sentence prediction. It learns contextual representations by predicting masked words using surrounding context. The pre-trained model can be fine-tuned for specific NLP tasks.",
+    "gold_chunks": [],
+    "category": "nlp"
+  }
+]

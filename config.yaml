@@ -1,0 +1,74 @@
+# Agent Memory Configuration
+
+# LLM Settings
+llm:
+  provider: "openai"
+  model: "gpt-4o"
+  temperature: 0.7
+  max_tokens: 1500
+
+# Embedding Models
+embeddings:
+  small:
+    provider: "openai"
+    model: "text-embedding-3-small"
+    dimensions: 1536
+  large:
+    provider: "openai"
+    model: "text-embedding-3-large"
+    dimensions: 3072
+
+# Short-Term Memory
+stm:
+  enabled: true
+  type: "rolling_buffer"  # or "summarization"
+  max_tokens: 4000
+  window_size: 10  # number of recent messages
+
+# Long-Term Memory
+ltm:
+  enabled: true
+  storage_path: "data/ltm.db"
+  vector_store_path: "data/chroma_db"
+  write_policy:
+    min_salience_score: 0.5
+    save_success_outcomes: true
+    recency_weight: 0.3
+
+# RAG Configuration
+rag:
+  corpus_path: "data/corpus"
+  chunk_strategies:
+    - name: "fixed"
+      chunk_size: 512
+      chunk_overlap: 50
+    - name: "recursive"
+      chunk_size: 1024
+      chunk_overlap: 100
+  top_k: 5
+  similarity_threshold: 0.7
+
+# Entity Memory
+entity_memory:
+  enabled: true
+  storage_path: "data/entities.db"
+  max_entities: 1000
+  track_relations: true
+
+# Experiment Settings
+experiments:
+  question_set_path: "data/questions.json"
+  output_path: "results"
+  random_seed: 42
+
+# Corpus Settings
+corpus:
+  source: "arxiv"
+  topics:
+    - "machine learning"
+    - "deep learning"
+    - "natural language processing"
+    - "computer vision"
+    - "reinforcement learning"
+  max_papers: 20
+  max_pages_per_paper: 30
